@@ -1,0 +1,23 @@
+{
+  "name": "KPI Goal Tracker",
+  "description": "Toont een statistiek met doelstelling en geeft visueel aan of de doelstelling is gehaald.",
+  "author": "Custom Viz",
+  "organization": "",
+  "logoUrl": "",
+  "supportUrl": "",
+  "privacyPolicyUrl": "",
+  "devMode": true,
+  "components": [
+    {
+      "id": "kpi-goal-tracker",
+      "name": "KPI Goal Tracker",
+      "description": "KPI met doelstelling en voortgangsindicator",
+      "iconUrl": "",
+      "resource": {
+        "js": "index.js",
+        "config": "config.json",
+        "css": "index.css"
+      }
+    }
+  ]
+}

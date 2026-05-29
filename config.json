@@ -1,0 +1,136 @@
+{
+  "data": [
+    {
+      "id": "concepts",
+      "label": "Gegevens",
+      "elements": [
+        {
+          "id": "metric",
+          "label": "Statistiek (actuele waarde)",
+          "type": "METRIC",
+          "options": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "id": "target",
+          "label": "Doelstelling",
+          "type": "METRIC",
+          "options": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        {
+          "id": "dimension",
+          "label": "Label / Naam KPI",
+          "type": "DIMENSION",
+          "options": {
+            "min": 0,
+            "max": 1
+          }
+        }
+      ]
+    }
+  ],
+  "style": [
+    {
+      "id": "general",
+      "label": "Algemeen",
+      "elements": [
+        {
+          "id": "metricLabel",
+          "label": "Naam van de statistiek",
+          "type": "TEXTINPUT",
+          "defaultValue": "Statistiek"
+        },
+        {
+          "id": "targetLabel",
+          "label": "Label voor doelstelling",
+          "type": "TEXTINPUT",
+          "defaultValue": "Doel"
+        },
+        {
+          "id": "unit",
+          "label": "Eenheid (bijv. €, %, stuks)",
+          "type": "TEXTINPUT",
+          "defaultValue": ""
+        },
+        {
+          "id": "prefix",
+          "label": "Prefix (bijv. €)",
+          "type": "TEXTINPUT",
+          "defaultValue": ""
+        },
+        {
+          "id": "decimals",
+          "label": "Decimalen",
+          "type": "SELECT",
+          "defaultValue": "0",
+          "options": [
+            { "label": "0", "value": "0" },
+            { "label": "1", "value": "1" },
+            { "label": "2", "value": "2" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thresholds",
+      "label": "Drempelwaarden",
+      "elements": [
+        {
+          "id": "thresholdGood",
+          "label": "Goed vanaf (% van doel)",
+          "type": "TEXTINPUT",
+          "defaultValue": "100"
+        },
+        {
+          "id": "thresholdWarning",
+          "label": "Waarschuwing vanaf (% van doel)",
+          "type": "TEXTINPUT",
+          "defaultValue": "85"
+        }
+      ]
+    },
+    {
+      "id": "colors",
+      "label": "Kleuren",
+      "elements": [
+        {
+          "id": "colorGood",
+          "label": "Kleur: gehaald",
+          "type": "FILL_COLOR",
+          "defaultValue": {
+            "color": "#1D9E75"
+          }
+        },
+        {
+          "id": "colorWarning",
+          "label": "Kleur: bijna",
+          "type": "FILL_COLOR",
+          "defaultValue": {
+            "color": "#BA7517"
+          }
+        },
+        {
+          "id": "colorBad",
+          "label": "Kleur: niet gehaald",
+          "type": "FILL_COLOR",
+          "defaultValue": {
+            "color": "#E24B4A"
+          }
+        },
+        {
+          "id": "backgroundColor",
+          "label": "Achtergrondkleur",
+          "type": "FILL_COLOR",
+          "defaultValue": {
+            "color": "#FFFFFF"
+          }
+        }
+      ]
+    }
+  ]
+}
