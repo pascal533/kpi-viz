@@ -1,22 +1,23 @@
 {
   "name": "KPI Goal Tracker",
+  "organization": "Custom Viz",
   "description": "Toont een statistiek met doelstelling en geeft visueel aan of de doelstelling is gehaald.",
-  "author": "Custom Viz",
-  "organization": "",
-  "logoUrl": "",
-  "supportUrl": "",
-  "privacyPolicyUrl": "",
+  "logoUrl": "https://pascal533.github.io/kpi-viz/index.css",
+  "packageUrl": "https://pascal533.github.io/kpi-viz/",
+  "organizationUrl": "https://pascal533.github.io/kpi-viz/",
+  "supportUrl": "https://pascal533.github.io/kpi-viz/",
+  "privacyPolicyUrl": "https://pascal533.github.io/kpi-viz/",
   "devMode": true,
   "components": [
     {
       "id": "kpi-goal-tracker",
       "name": "KPI Goal Tracker",
       "description": "KPI met doelstelling en voortgangsindicator",
-      "iconUrl": "",
+      "iconUrl": "https://pascal533.github.io/kpi-viz/index.css",
       "resource": {
-        "js": "index.js",
-        "config": "config.json",
-        "css": "index.css"
+        "js": "https://pascal533.github.io/kpi-viz/index.js",
+        "config": "https://pascal533.github.io/kpi-viz/config.json",
+        "css": "https://pascal533.github.io/kpi-viz/index.css"
       }
     }
   ]
